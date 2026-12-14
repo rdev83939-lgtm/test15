@@ -1,0 +1,16 @@
+{
+  "id": "com.vegamovies.stremio",
+  "version": "1.0.2",
+  "name": "VegaMovies",
+  "description": "Stream movies & series from VegaMovies (V-Cloud / Nexdrive)",
+  "logo": "https://www.google.com/s2/favicons?domain=vegamovies.market&sz=128",
+  "resources": ["stream"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt", "tmdb:"],
+  "catalogs": [],
+  "behaviorHints": {
+    "adult": false,
+    "p2p": false,
+    "configurable": false
+  }
+}
